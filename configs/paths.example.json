@@ -1,0 +1,8 @@
+{
+  "s2d": {"data": "data/s2d/test.jsonl"},
+  "hotpotqa": {"data": "data/inference/hotpotqa/dev.jsonl", "gold": "data/gold/hotpotqa/dev.jsonl"},
+  "musique": {"data": "data/musique/evaluation.jsonl"},
+  "medcalc": {"data": "data/medcalc/evaluation.jsonl"},
+  "wb_model_multihop": {"items": "data/model_multihop/test_items.jsonl", "prompts": "data/model_multihop/test_prompts.jsonl"},
+  "wb_wrong_intermediate": {"items": "data/wrong_intermediate/test_items.jsonl", "prompts": "data/wrong_intermediate/test_prompts.jsonl"}
+}

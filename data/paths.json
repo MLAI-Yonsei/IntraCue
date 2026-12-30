@@ -1,0 +1,23 @@
+{
+  "hotpotqa": {
+    "data": "hotpotqa/test.jsonl",
+    "gold": "hotpotqa/test_gold.jsonl"
+  },
+  "medcalc": {
+    "data": "medcalc/test.jsonl"
+  },
+  "musique": {
+    "data": "musique/test.jsonl"
+  },
+  "s2d": {
+    "data": "s2d/test.jsonl"
+  },
+  "wb_model_multihop": {
+    "items": "wb_model_multihop/test_items.jsonl",
+    "prompts": "wb_model_multihop/test_prompts.jsonl"
+  },
+  "wb_wrong_intermediate": {
+    "items": "wb_wrong_intermediate/test_items.jsonl",
+    "prompts": "wb_wrong_intermediate/test_prompts.jsonl"
+  }
+}

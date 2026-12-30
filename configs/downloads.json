@@ -1,0 +1,62 @@
+{
+  "s2d": {
+    "base_url": "https://raw.githubusercontent.com/metaevo-ai/mce-artifact/{revision}/env/symptom_diagnosis/data/",
+    "files": {
+      "test.jsonl": {
+        "size": 41018,
+        "sha256": "6a6b224665715f40d42a46eed82498698d39fa7689241eaae2cc2276e444671d"
+      },
+      "train.jsonl": {
+        "size": 38578,
+        "sha256": "b41e494b40bf971a1eadd79ed4dda527640916abe0a2dc94e047e13ef293ee4c"
+      },
+      "val.jsonl": {
+        "size": 9746,
+        "sha256": "f6ad74bea9fb59f4a3abf930668042c33fbb7519bc9e2568a9758c2a0b1277e8"
+      }
+    }
+  },
+  "medcalc": {
+    "base_url": "https://huggingface.co/datasets/nsk7153/MedCalc-Bench-Verified/resolve/{revision}/",
+    "files": {
+      "test_data.csv": {
+        "size": 5368480,
+        "sha256": "9d296b09668d945d7c4ad8136032e984a3a3b8b0a7b046eb0f9f787331d9d97d"
+      },
+      "train_data.csv": {
+        "size": 51121580,
+        "sha256": "bd0292576be31e2fa8140c2e9eb456168335a85d1986155f010082d64f497845"
+      }
+    }
+  },
+  "musique": {
+    "base_url": "https://huggingface.co/datasets/bdsaglam/musique/resolve/{revision}/",
+    "files": {
+      "musique_ans_v1.0_dev.jsonl": {
+        "size": 30439728,
+        "sha256": "15fa63794d18a94ce12411aca6e2327e65b6e83b0b1490efab3f1962e48abf3b"
+      },
+      "musique_ans_v1.0_train.jsonl": {
+        "size": 241046755,
+        "sha256": "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a"
+      }
+    }
+  },
+  "hotpotqa": {
+    "base_url": "https://huggingface.co/datasets/hotpotqa/hotpot_qa/resolve/{revision}/",
+    "files": {
+      "distractor/train-00000-of-00002.parquet": {
+        "size": 165624177,
+        "sha256": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68"
+      },
+      "distractor/train-00001-of-00002.parquet": {
+        "size": 166162479,
+        "sha256": "713661628434fbb19fff7392e2e321e4ed107e3c7c7784d0690946e5f722763f"
+      },
+      "distractor/validation-00000-of-00001.parquet": {
+        "size": 27452575,
+        "sha256": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6"
+      }
+    }
+  }
+}

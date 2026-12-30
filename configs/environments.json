@@ -1,0 +1,169 @@
+{
+  "hp_at": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "safetensors": "0.8.0",
+      "httpx": "0.28.1",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "hp_at_lt": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "hp_at_tt": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "hp_main": {
+    "python": "3.12.14",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "med_gemma": {
+    "python": "3.12.12",
+    "packages": {
+      "httpx": "0.29.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "vllm": "0.32.0+cu129"
+    },
+    "vllm_service": "0.32.0+cu129"
+  },
+  "med_9b": {
+    "python": "3.12.14",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "med_main": {
+    "python": "3.12.12",
+    "packages": {
+      "accelerate": "1.15.0",
+      "httpx": "0.28.1",
+      "peft": "0.21.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.13.0+cu126",
+      "transformers": "5.17.0"
+    },
+    "vllm_service": "0.32.0+cu129"
+  },
+  "mu": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "safetensors": "0.8.0",
+      "httpx": "0.28.1",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "s2d_gemma": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "s2d_9b": {
+    "python": "3.12.14",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "s2d_at": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0"
+    }
+  },
+  "s2d_at_lt": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0"
+    }
+  },
+  "s2d_at_tt": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0"
+    }
+  },
+  "s2d_main": {
+    "python": "3.12.14",
+    "packages": {
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "httpx": "0.29.0",
+      "vllm": "0.32.0+cu129"
+    }
+  },
+  "wb_multi": {
+    "python": "3.12.14",
+    "packages": {
+      "vllm": "0.32.0+cu129",
+      "torch": "2.13.0+cu129",
+      "transformers": "5.19.0",
+      "safetensors": "0.8.0",
+      "httpx": "0.28.1",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "wb_wrong": {
+    "python": "3.12.12",
+    "packages": {
+      "accelerate": "1.15.0",
+      "httpx": "0.29.0",
+      "peft": "0.21.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.13.0+cu126",
+      "transformers": "5.17.0"
+    },
+    "vllm_service": "0.32.0"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "seed": 42,
+  "epochs": 5,
+  "batch_size": 50,
+  "context_bytes": 20000,
+  "reader": {
+    "prompt": "An activation vector from layer {layer} of a language model is enclosed in activation tags: <activation>{char}</activation>. Produce distinct concepts that encode this activation, each as a '- ' bullet on its own line.",
+    "alpha": 16000.0,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64,
+    "max_new_tokens": 256,
+    "gemma_slot": "㈜",
+    "gemma_token": 246566,
+    "adapters": {
+      "qwen_27b": {
+        "revision": "74e9dcdceafa3f14c38e223b5217ca9db44b3cba",
+        "weight_sha256": "7d4b301e002246af3c3f2bb6e768f8fa62f8aac2c231a0bd02a8d4f9ecafd9aa"
+      },
+      "qwen_9b": {
+        "revision": "b3eab31e7cfafc5f6502a9f5632a726f1dbe1443"
+      },
+      "ao": {
+        "revision": "7ba76d7e026eabb0ec098b70a80826acc380e774"
+      },
+      "gemma_lens": {
+        "revision": "b3eab31e7cfafc5f6502a9f5632a726f1dbe1443"
+      }
+    }
+  },
+  "profiles": {
+    "hp_at": {
+      "channels": [
+        "AT"
+      ],
+      "meta": "first_batch",
+      "layers": [],
+      "positions": [],
+      "adapter": null,
+      "selection": [
+        "answer_f1_pct",
+        "em_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 4096,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "hp_at_lt": {
+      "channels": [
+        "AT",
+        "LT"
+      ],
+      "meta": "first_batch",
+      "layers": [
+        44,
+        52,
+        60
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "answer_f1_pct",
+        "em_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 4096,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "hp_at_tt": {
+      "channels": [
+        "AT",
+        "TT"
+      ],
+      "meta": "first_batch",
+      "layers": [],
+      "positions": [],
+      "adapter": null,
+      "selection": [
+        "answer_f1_pct",
+        "em_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 4096,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "hp_main": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_batch",
+      "layers": [
+        44,
+        52,
+        60
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "answer_f1_pct",
+        "em_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 4096,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "med_gemma": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "preview_each_epoch",
+      "layers": [
+        40
+      ],
+      "positions": [
+        2,
+        4
+      ],
+      "adapter": "gemma_lens",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "med_9b": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "preview_each_epoch",
+      "layers": [
+        22
+      ],
+      "positions": [
+        2,
+        4
+      ],
+      "adapter": "qwen_9b",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "med_main": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "preview_each_epoch",
+      "layers": [
+        44
+      ],
+      "positions": [
+        2,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "mu": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "history",
+      "layers": [
+        40
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "answer_f1_pct",
+        "em_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_gemma": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_example_then_history",
+      "layers": [
+        45
+      ],
+      "positions": "prompt_window_32",
+      "adapter": "ao",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_9b": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_batch",
+      "layers": [
+        22,
+        26,
+        30
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_9b",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_at": {
+      "channels": [
+        "AT"
+      ],
+      "meta": "first_example_then_history",
+      "layers": [],
+      "positions": [],
+      "adapter": null,
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_at_lt": {
+      "channels": [
+        "AT",
+        "LT"
+      ],
+      "meta": "first_example_then_history",
+      "layers": [
+        44,
+        52,
+        60
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_at_tt": {
+      "channels": [
+        "AT",
+        "TT"
+      ],
+      "meta": "first_example_then_history",
+      "layers": [],
+      "positions": [],
+      "adapter": null,
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "s2d_main": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_example_then_history",
+      "layers": [
+        44,
+        52,
+        60
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "accuracy_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "wb_multi": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_batch",
+      "layers": [
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60
+      ],
+      "positions": "thinking_tail_12",
+      "adapter": "qwen_27b",
+      "selection": [
+        "pass_pct"
+      ],
+      "train_max_tokens": 8192,
+      "test_max_tokens": 8192,
+      "sampling_during_optimization": false,
+      "parent": "validation_best"
+    },
+    "wb_wrong": {
+      "channels": [
+        "AT",
+        "TT",
+        "LT"
+      ],
+      "meta": "first_batch",
+      "layers": [
+        44,
+        52,
+        60
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "adapter": "qwen_27b",
+      "selection": [
+        "pass_pct"
+      ],
+      "train_max_tokens": 4096,
+      "test_max_tokens": 4096,
+      "sampling_during_optimization": true,
+      "parent": "validation_best"
+    }
+  },
+  "reference_editors": {
+    "meta": "gpt-6-luna",
+    "base": "gpt-6-luna",
+    "reasoning_effort": "high"
+  }
+}

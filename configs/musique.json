@@ -1,0 +1,9 @@
+{
+  "raw_sha": "78928205caeeb9e8eff51aff3764cb6cc5336c7013a196ed5c299952882e91d2",
+  "arg_R3_R1": "c10e9f7d7382eb2b6dec487243c67c210e4db5d3119a712c4902ccb3a7ebfcdf",
+  "R3_request_sha": "1bb2a562bd294793d41d774d0c61aca3f25c1ff36d43870d328fa07be3e6e4a5",
+  "R3_memory_sha": "54d41373f9e0baf6e992c989d67e3a3e1b2bf622a06ed69732d588676f535803",
+  "R3_message_sha": "67dd8bca925db9a6a1bb04f5a67e2e088fa94c07c055d1fa1fa99eeb12fbd816",
+  "R3_token_ids_sha": "f98d6ff11663976c1c445b62df9a1bfb16a4a4e6f34340cb26d745ec8d886c4d",
+  "instruction": "Use the question and original numbered passages. Write exactly two final lines. Write Supporting Passages: followed by a JSON list of original integer passage IDs. Then write Answer: followed by the short answer."
+}

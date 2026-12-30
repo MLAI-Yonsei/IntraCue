@@ -1,0 +1,53 @@
+{
+  "s2d": {
+    "source_split": "evaluation",
+    "count": 212,
+    "ordered_ids_sha256": "0b2ef6b298fa86897d5cdb1dcec83dffc892acbcaabab20e1ec5a838b4836d8e",
+    "recorded_file_sha256": {
+      "split": "6a6b224665715f40d42a46eed82498698d39fa7689241eaae2cc2276e444671d"
+    }
+  },
+  "medcalc": {
+    "source_split": "evaluation",
+    "count": 1100,
+    "ordered_ids_sha256": "f5b0edd402409c1898786b318928d80b8f30f7eef5691c77efbffa71884a52ab",
+    "recorded_file_sha256": {
+      "split": "faea1e7bf6e63042a78f90d1b45c6cef148b86061de023b307993cf2bf891dc3"
+    }
+  },
+  "hotpotqa": {
+    "source_split": "dev",
+    "count": 1000,
+    "ordered_ids_sha256": "1e551ec8fd3db79d5760fc526ef7ebe41c755b07e088e0ce1669dc8d8d29ce49",
+    "recorded_file_sha256": {
+      "inference": "096b5c9273efef31f751f0bd7fffe6535ad3b3553f1cf6b93ea283b80fb9bb4d",
+      "gold": "e1d5ade097bb5b5c00f2964eef0d62cc92f6ca170686adb133c766e0ace7e4d3"
+    }
+  },
+  "musique": {
+    "source_split": "evaluation",
+    "count": 1000,
+    "ordered_ids_sha256": "56f65d43dc82a93a66f38d6ca6aab45b6fb7c1af3671cabc3c8a9bfbba943520",
+    "recorded_file_sha256": {
+      "split": "7ecbf0ad3b9803e4fee3e283ab274cfcef8f433de53f0516c49b44366ce5a46c"
+    }
+  },
+  "wb_model_multihop": {
+    "source_split": "test",
+    "count": 33,
+    "ordered_ids_sha256": "0e343f256fe83400f46e245f47c85025b7dba870b8742fdabaa0e6708697d3a9",
+    "recorded_file_sha256": {
+      "items": "dd4cca4a9742529010cb57ccff84bac2664d20b9873b86622757b1de13c6d61a",
+      "prompts": "205201d0489483f33667ec9683936b3a74a4554cc8d6edf2a1f952c3916d350a"
+    }
+  },
+  "wb_wrong_intermediate": {
+    "source_split": "test",
+    "count": 33,
+    "ordered_ids_sha256": "9a5c3bbbf6314539654119d3df7da1e2baf08b5bfccc355e1670c2cd9c7a23b8",
+    "recorded_file_sha256": {
+      "items": "914dd14c5053ce9bb0967c3daae8680bdaf7d75527b47b795a6a573f295b4533",
+      "prompts": "9c1b4d328f3e790aa763a1623a680a640d794b4c8638314356135ef430b0e2eb"
+    }
+  }
+}

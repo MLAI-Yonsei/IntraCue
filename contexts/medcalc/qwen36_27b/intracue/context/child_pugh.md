@@ -1,0 +1,8 @@
+# Child-Pugh score
+
+Triggers: Child-Pugh, Child Pugh, Child-Turcotte-Pugh, CTP score, cirrhosis severity score.
+
+- Score the five components from the requested clinical time: total bilirubin (mg/dL: `<2` = 1, `2–3` = 2, `>3` = 3); albumin (g/dL: `>3.5` = 1, `2.8–3.5` = 2, `<2.8` = 3); INR (`<1.7` = 1, `1.7–2.3` = 2, `>2.3` = 3); ascites (absent = 1, slight/mild or moderate = 2, severe = 3); hepatic encephalopathy (none = 1, West Haven grade I–II = 2, grade III–IV = 3). Sum the five points; do not round the total.
+- Use the exact INR or prothrombin-time thresholds named by the requested version. If the note gives INR, do not score from a different coagulation measure or shift the strict boundary.
+- Judge ascites by severity at the requested assessment: absent fluid scores 1; slight/mild or moderate ascites scores 2; severe or refractory ascites scores 3. Mild ascites does not need to have been treated with diuretics to score 2. Count small fluid collections when the note identifies them as ascites, but do not infer ascites from abdominal fullness alone. A history of treatment response does not override current findings of tense ascites.
+- Grade encephalopathy from documented mental status and neurologic findings using West Haven criteria. Do not infer it from cirrhosis alone or nonspecific sleepiness. Grade I–II earns 2 points; grade III–IV earns 3. Marked confusion or disorientation, inability to follow simple commands, incoherent or incomprehensible speech, or markedly abnormal behavior with somnolence indicates grade III or worse rather than mild grade I–II. Asterixis alone does not distinguish grade II from III; use the full mental-status description. Use the pretreatment state when requested.

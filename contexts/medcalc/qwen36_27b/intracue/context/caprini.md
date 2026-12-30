@@ -1,0 +1,11 @@
+# Caprini VTE risk assessment
+
+Triggers: Caprini, Caprini score, venous thromboembolism risk assessment, VTE risk.
+
+- Use the exact Caprini version named by the task or source; do not mix point values across versions. In the 2005 model, age 41–60 = 1, 61–74 = 2, and ≥75 = 3; BMI >25 = 1; varicose veins = 1; chronic lung disease = 1; bed rest >72 hours = 2; planned major or laparoscopic surgery over 45 minutes = 2; sepsis within the previous month = 1; prior major surgery within 1 month = 1; and central venous access = 2.
+- The listed factors are not the entire 2005 checklist. Also check for swollen legs (1 point), oral contraceptive or hormone therapy (1), an immobilizing lower-extremity cast (2), personal history of VTE (3), and stroke/CVA within the previous month (5). A cast can apply separately from bed rest over 72 hours when both criteria are met.
+- Check malignancy separately: the 2005 Caprini model assigns 2 points for current or previous malignancy. Ongoing cancer-directed treatment counts as current treatment even when surveillance shows no recurrence; apply the named version's definition and do not mistake “no evidence of recurrence” for “no malignancy history.”
+- Some 2005 checklists also score serious lung disease, including pneumonia within the previous month, as 1 point. Apply this only when it appears in the specified checklist and anchor the one-month window to the requested assessment date.
+- Planned minor surgery lasting under 45 minutes scores 1 point; the 2-point major-surgery item applies when operative time exceeds 45 minutes. Apply the exact procedure item in the named version; do not double-count the same operation without separate checklist criteria.
+- Family history of VTE and confirmed thrombophilia (including persistently or clearly elevated homocysteine) are each 3-point factors. A negative genetic panel does not negate separately documented elevated homocysteine. If a level is borderline and no reference range or interpretation is supplied, do not assume it is elevated.
+- Count each distinct applicable item once, including time-windowed history items when the chosen version includes them. Do not count a vague or unspecified line as central venous access; use the selected version's exact bed-rest and catheter criteria and return the sum.

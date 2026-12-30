@@ -1,0 +1,57 @@
+{
+  "id_pattern": "paper-s2d-evaluation-{index:03d}",
+  "dataset": "s2d",
+  "classes": 22,
+  "n": 212,
+  "dataset_revision": "c63300daef93404e22e2569b3d08e72843e7123b",
+  "file_sha256": "6a6b224665715f40d42a46eed82498698d39fa7689241eaae2cc2276e444671d",
+  "rows_sha256": "0832e3982c8bc397e251777393be4f6a66d5a2a6e15b1f79db060f55ad810a99",
+  "ids_sha256": "0b2ef6b298fa86897d5cdb1dcec83dffc892acbcaabab20e1ec5a838b4836d8e",
+  "model": "qwen3.6-27b",
+  "revision": "8f33b98937c6031bb49e713dee3e8e185aafd26f",
+  "seed": 42,
+  "max_tokens": 8192,
+  "context_bytes": 20000,
+  "context_policy": "paragraph",
+  "temperature": 0,
+  "top_p": 1,
+  "thinking": true,
+  "tokenizer_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "template_sha256": "1b8361565cc35d47551d342214cff341c0f1a9685ce529c7ce31de0ed3616248",
+  "adapter_sha256": "7d4b301e002246af3c3f2bb6e768f8fa62f8aac2c231a0bd02a8d4f9ecafd9aa",
+  "variants": {
+    "intracue": {
+      "context": "s2d/qwen36_27b/intracue",
+      "selected": "iter5_sub3",
+      "engine": "vllm",
+      "concurrency": 8,
+      "tp": 2,
+      "prompt_ids_sha256": "308326d200d55a90c1b00cd8041d09b6e7c3437db7dbfa7b1b84e817bbe14380"
+    },
+    "at": {
+      "context": "s2d/qwen36_27b/at",
+      "selected": "iter5_sub3",
+      "engine": "vllm",
+      "concurrency": 8
+    },
+    "at_tt": {
+      "context": "s2d/qwen36_27b/at_tt",
+      "selected": "iter5_sub3",
+      "engine": "vllm",
+      "concurrency": 8
+    },
+    "at_lt": {
+      "context": "s2d/qwen36_27b/at_lt",
+      "selected": "iter2_sub3",
+      "engine": "vllm",
+      "concurrency": 8
+    }
+  },
+  "main_replica_sizes": [59, 51, 51, 51],
+  "primary": {
+    "n": 211,
+    "excluded_id": "paper-s2d-evaluation-140",
+    "validation_id": "paper-s2d-validation-027",
+    "ordered_ids_sha256": "45c0daafcbff0fd866085e1738cfa735befae67de795a8d9a91225bdb8e848cb"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "hotpotqa": {
+    "train": {
+      "data": "hotpotqa/train.jsonl",
+      "gold": "hotpotqa/train_gold.jsonl"
+    },
+    "validation": {
+      "data": "hotpotqa/validation.jsonl",
+      "gold": "hotpotqa/validation_gold.jsonl"
+    }
+  },
+  "medcalc": {
+    "train": {
+      "data": "medcalc/train.jsonl"
+    },
+    "validation": {
+      "data": "medcalc/validation.jsonl"
+    }
+  },
+  "musique": {
+    "train": {
+      "data": "musique/train.jsonl"
+    },
+    "validation": {
+      "data": "musique/validation.jsonl"
+    }
+  },
+  "s2d": {
+    "train": {
+      "data": "s2d/train.jsonl"
+    },
+    "validation": {
+      "data": "s2d/validation.jsonl"
+    }
+  },
+  "wb_model_multihop": {
+    "train": {
+      "items": "wb_model_multihop/train_items.jsonl",
+      "prompts": "wb_model_multihop/train_prompts.jsonl"
+    },
+    "validation": {
+      "items": "wb_model_multihop/validation_items.jsonl",
+      "prompts": "wb_model_multihop/validation_prompts.jsonl"
+    }
+  },
+  "wb_wrong_intermediate": {
+    "train": {
+      "items": "wb_wrong_intermediate/train_items.jsonl",
+      "prompts": "wb_wrong_intermediate/train_prompts.jsonl"
+    },
+    "validation": {
+      "items": "wb_wrong_intermediate/validation_items.jsonl",
+      "prompts": "wb_wrong_intermediate/validation_prompts.jsonl"
+    }
+  }
+}

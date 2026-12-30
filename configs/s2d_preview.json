@@ -1,0 +1,9 @@
+{
+  "item": "paper-s2d-train-000",
+  "messages": "fd9483d0ef0abff851d8772b15b81de601c18db7e173df30eb5813532dfd364b",
+  "prompt_n": 221,
+  "prompt_sha256": "7a249bce3ff931eb8d2b4fc013e4d2415cd09b257c1383255767bb813b79db57",
+  "seed": 42,
+  "model_revision": "8f33b98937c6031bb49e713dee3e8e185aafd26f",
+  "adapter_sha256": "7d4b301e002246af3c3f2bb6e768f8fa62f8aac2c231a0bd02a8d4f9ecafd9aa"
+}
